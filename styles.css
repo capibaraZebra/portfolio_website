@@ -1,0 +1,262 @@
+* {
+    font-family: "Fredoka";
+    margin: 0;
+    padding: 0;
+    letter-spacing: 1.2;
+    font-weight: 600;
+    color: black;
+}
+
+/*colors
+
+Yellow: #E7E247
+Red: #F8333C
+Pink: #FCD7EA
+Dark: #14080E
+Green: #62949A
+
+*/
+
+html {
+    font-size: 16px;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+}
+
+main {
+    padding-top: 12rem;
+    padding-bottom: 6rem;
+    margin: 0 auto;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-weight: 500;
+    font-size: 1.8rem;
+}
+
+h3 {
+    font-weight: 500;
+    font-size: 1.2rem;
+}
+
+h4 {
+    font-size: 1rem;
+    font-weight: 400;
+}
+
+p {
+    font-size: 1rem;
+    font-weight: 300;
+    font-family: "Nunito";
+}
+
+/*header*/
+
+header {
+    position: fixed;
+    height: 5rem;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    z-index: 5;
+    width: 100%;
+}
+
+header h1 {
+    margin-left: 6rem;
+}
+
+header h1:hover a {
+    color: #F8333C;
+    transition: color 100ms ease-in;
+}
+
+header a {
+    text-decoration: none;
+}
+
+nav {
+    margin-right: 4rem;
+}
+
+nav li {
+    font-family: "Fredoka";
+    display: inline-block;
+    margin: 0.5rem;
+    padding: 0.5rem 1rem;
+    border-radius: 0.7rem;
+    transition: all 300ms ease-in-out;
+}
+
+nav li:hover {
+    background-color: #E0F77A;
+    transition: all 200ms ease-in-out;
+}
+
+nav li:hover a {
+    color: #F8333C;
+    transition: all 200ms ease-in-out;
+}
+
+nav li:active {
+    background-color: #F8333C;
+    transition: all 100ms ease-in-out;
+}
+
+/*main illustrations*/
+
+.illustrations main {
+    width: 90%;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.illustrations article {
+    height: 20rem;
+    width: 20rem;
+    margin: 1.5rem;
+}
+
+.illustrations img {
+    display: block;
+    max-width: 100%;
+    max-height: 100%;
+    margin: auto auto;
+    border-radius: .1rem;
+    box-shadow: .3rem .3rem #FCD7EA;;
+}
+
+.illustrations img:hover {
+    box-shadow: .4rem .4rem #3FE6A6;
+    transition: all 100ms ease-in-out;
+}
+
+/*main CV*/
+
+.homePage main {
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+}
+
+.CV {
+    grid-column: 2 / span 1;
+    line-height: 1.6rem;
+}
+
+.CV_section {
+    margin: 0 0 2.5rem 0;
+}
+
+.CV_item {
+    margin: 0.8rem 0 2rem;
+}
+
+.CV h3 {
+    color: #62949A;
+}
+
+.CV h4 {
+    margin-bottom: .5rem;
+}
+
+/*footer*/
+
+footer {
+    height: 8rem;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E0F77A;
+}
+
+footer h3 {
+    margin-left: 6rem;
+    font-weight: 400;
+}
+
+footer .socials {
+    margin-right: 6rem;
+}
+
+footer .socials i {
+    margin: 0 0.4rem;
+}
+
+/*colors and fonts*/
+
+.oceanGreen {
+    background-color: #3FE6A6;
+}
+
+.grassGreen {
+    background-color: #E0F77A;
+}
+
+.brokenWhite {
+    background-color: #FAFDE7;
+}
+
+.blushPink {
+    background-color: #FCD7EA;
+}
+
+.babyBlue {
+    background-color: #6FDCF6;
+}
+
+.fredoka {
+    font-family: "Fredoka";
+}
+
+p.regular {
+    font-weight: 500;
+}
+
+p.bold {
+    font-weight: 800;
+}
+
+p.italic {
+    font-weight: 500;
+    font-style: italic;
+}
+
+.nunito {
+    font-family: "Nunito";
+}
+
+/*Stylesheet layout*/
+
+.container {
+    margin: 0 auto 60;
+}
+
+.colorCard {
+padding: 50px;
+display: inline-block;
+margin: 0px auto;
+border-radius: 30px;
+width: 140px;
+}
+
+.colorCard h2 {
+    margin: 0;
+}
+
+.font-panel {
+    display: inline-block;
+    margin: 0 60 0 0;
+}
+
+.font-panel h3 {
+    margin: 0 0 5 0;
+}
